@@ -175,7 +175,6 @@ make check-memory
 |---|---|---|
 | Teammate 1 (Lead) | FastAPI, Hybrid RAG, LiteLLM, Docker | `src/api/`, `src/retrieval/`, `src/llm/`, `src/cache/`, `docker-compose.yml` |
 | Teammate 2 | PDF Ingestion, Anti-Hijacking, AST Math | `src/ingest/`, `src/security/`, `src/math_engine/` |
-| Teammate 3 | Frontend, Benchmark, Evaluation | `src/ui/`, `eval/` |
 
 ## AI Log
 
